@@ -118,12 +118,18 @@ Replace `123` with the giveaway post ID. The listing shortcode uses the layout a
 
 | | Minimum | Tested up to |
 |---|---:|---:|
-| WordPress | 6.2 | 7.1.5 |
+| WordPress | 6.2 | 7.2 |
 | PHP | 7.4 | 8.x |
 
 ---
 
 ## Changelog
+
+### 1.0.15
+
+- Fix the Entries filter URL.
+- Keep the entry confirmation on the giveaway page after submission.
+- Tested with WordPress 7.2.
 
 ### 1.0.13 — 2026-11-28
 

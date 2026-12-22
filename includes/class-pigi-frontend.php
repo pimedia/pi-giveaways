@@ -376,7 +376,7 @@ final class PIGI_Frontend {
 	public function render_outcome_modal() {
 		$result_nonce = sanitize_text_field( wp_unslash( $_GET['pigiveaways_result_nonce'] ?? '' ) );
 		$result       = sanitize_key( wp_unslash( $_GET['pigiveaways_result'] ?? '' ) );
-		$giveaway_id  = absint( $_GET['pigiveaways_giveaway'] ?? 0 );
+		$giveaway_id  = absint( $_GET['pigiveaways_result_id'] ?? 0 );
 		if ( ! wp_verify_nonce( $result_nonce, 'pigiveaways_result_' . $giveaway_id ) ) {
 			return;
 		}
@@ -647,9 +647,10 @@ final class PIGI_Frontend {
 	private function redirect( $id, $result, $referral = '' ) {
 		$url  = wp_get_referer();
 		$url  = $url ? $url : get_permalink( $id );
+		// WordPress reserves pigiveaways_giveaway for the giveaway slug.
 		$args = array(
 			'pigiveaways_result'       => sanitize_key( $result ),
-			'pigiveaways_giveaway'     => absint( $id ),
+			'pigiveaways_result_id'    => absint( $id ),
 			'pigiveaways_result_nonce' => wp_create_nonce( 'pigiveaways_result_' . absint( $id ) ),
 		);
 		if ( $referral ) {

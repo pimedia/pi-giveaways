@@ -3,9 +3,9 @@ Contributors: parorrey
 Donate link: https://www.parorrey.com/donate/
 Tags: giveaway, prize, entries, promotion
 Requires at least: 6.2
-Tested up to: 7.1.5
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.13
+Stable tag: 1.0.15
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -25,8 +25,6 @@ Every feature included in this WordPress.org plugin is fully available without a
 * Reusable default forms with per-giveaway field controls.
 * Giveaway listings with current and past sections.
 * Entry moderation, CSV export, and unlimited manual winner records.
-* Winner reviews, Media Library photo selection, and YouTube, Instagram, or Facebook video/reel URLs.
-* Historical giveaways with silent entry-linked or manually named winner records and separate opt-in public display.
 * Entry confirmation and administrator notification emails through `wp_mail()`.
 * Honeypot protection and optional Google reCAPTCHA v3.
 * A built-in reCAPTCHA configuration test with score reporting and frontend error recovery.
@@ -101,6 +99,12 @@ When enabled, the visitor's browser loads the Google reCAPTCHA script and reques
 
 == Changelog ==
 
+= 1.0.15 =
+* Fix the Entries filter URL.
+
+= 1.0.14 =
+* Fix a 404 after submission so the entry confirmation opens on the giveaway page.
+
 = 1.0.13 =
 * Add a Select or upload photos button for each winner using the WordPress Media Library.
 * Add a Video or reel URLs field alongside each winner’s photos and review, supporting YouTube, Instagram, and Facebook.
@@ -108,6 +112,7 @@ When enabled, the visitor's browser loads the Google reCAPTCHA script and reques
 * Support reviews and photos for both entry-linked and manually recorded historical winners.
 * Record historical winners silently without triggering winner-award notifications.
 * Keep publication of winner details on the giveaway page controlled by a separate checkbox.
+
 
 = 1.0.12 =
 * Select or upload multiple winner photos using the WordPress Media Library.

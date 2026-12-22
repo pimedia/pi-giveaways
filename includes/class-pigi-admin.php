@@ -667,7 +667,7 @@ final class PIGI_Admin {
 			$notice_type = 'error' === sanitize_key( wp_unslash( $_GET['pigiveaways_notice_type'] ?? '' ) ) ? 'notice-error' : 'notice-success';
 			echo '<div class="notice ' . esc_attr( $notice_type ) . ' is-dismissible"><p>' . esc_html( sanitize_text_field( wp_unslash( $_GET['pigiveaways_notice'] ) ) ) . '</p></div>';
 		}
-		echo '<form method="get" class="pig-filter"><input type="hidden" name="page" value="pi-giveaways-entries"><select name="giveaway_id"><option value="0">' . esc_html__( 'Select a giveaway', 'pi-giveaways' ) . '</option>';
+		echo '<form method="get" class="pig-filter"><input type="hidden" name="page" value="pigiveaways-entries"><select name="giveaway_id"><option value="0">' . esc_html__( 'Select a giveaway', 'pi-giveaways' ) . '</option>';
 		foreach ( $giveaways as $g ) {
 			echo '<option value="' . absint( $g->ID ) . '" ' . selected( $giveaway_id, $g->ID, false ) . '>' . esc_html( $g->post_title ) . '</option>';
 		}
