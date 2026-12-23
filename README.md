@@ -125,6 +125,10 @@ Replace `123` with the giveaway post ID. The listing shortcode uses the layout a
 
 ## Changelog
 
+### 1.0.16
+
+- Display the live countdown in a full-width panel below the giveaway image with larger responsive text.
+
 ### 1.0.15
 
 - Fix the Entries filter URL.

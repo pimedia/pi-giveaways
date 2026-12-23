@@ -5,7 +5,7 @@ Tags: giveaway, prize, entries, promotion
 Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.15
+Stable tag: 1.0.16
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -98,6 +98,9 @@ When enabled, the visitor's browser loads the Google reCAPTCHA script and reques
 * [Google Terms of Service](https://policies.google.com/terms)
 
 == Changelog ==
+
+= 1.0.16 =
+* Display the live countdown in a full-width panel below the giveaway image.
 
 = 1.0.15 =
 * Fix the Entries filter URL.
